@@ -1,0 +1,1 @@
+Claude Codeから連携テスト成功
